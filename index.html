@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>La Guerra Fría</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+color:#222;
+line-height:1.8;
+}
+
+/* ENCABEZADO */
+
+header{
+background:linear-gradient(to right,#001f3f,#004080);
+color:white;
+text-align:center;
+padding:80px;
+}
+
+header h1{
+font-size:60px;
+}
+
+header p{
+font-size:22px;
+margin-top:15px;
+}
+
+/* MENU */
+
+.menu{
+background:#111;
+padding:20px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.menu-boton{
+display:inline-block;
+margin:8px;
+padding:12px 22px;
+background:#003366;
+color:white;
+text-decoration:none;
+border-radius:12px;
+font-weight:bold;
+transition:0.4s;
+}
+
+.menu-boton:hover{
+background:#0055aa;
+transform:scale(1.05);
+}
+
+/* SECCIONES */
+
+section{
+width:90%;
+margin:auto;
+padding:70px 0;
+}
+
+h2{
+color:#003366;
+margin-bottom:25px;
+border-left:8px solid #003366;
+padding-left:15px;
+font-size:35px;
+}
+
+.contenedor{
+display:flex;
+flex-wrap:wrap;
+gap:35px;
+align-items:center;
+}
+
+.texto{
+flex:1;
+min-width:300px;
+}
+
+.imagen{
+flex:1;
+min-width:300px;
+}
+
+/* IMAGENES */
+
+.imagen img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:15px;
+margin-bottom:20px;
+box-shadow:0px 0px 15px rgba(0,0,0,0.3);
+transition:0.4s;
+}
+
+.imagen img:hover{
+transform:scale(1.03);
+}
+
+/* LINEA DEL TIEMPO */
+
+.timeline{
+position:relative;
+max-width:1000px;
+margin:auto;
+}
+
+.timeline::after{
+content:'';
+position:absolute;
+width:6px;
+background:#003366;
+top:0;
+bottom:0;
+left:50%;
+margin-left:-3px;
+}
+
+.evento{
+padding:10px 40px;
+position:relative;
+width:50%;
+}
+
+.evento::after{
+content:'';
+position:absolute;
+width:25px;
+height:25px;
+right:-17px;
+background:white;
+border:4px solid #003366;
+top:15px;
+border-radius:50%;
+z-index:1;
+}
+
+.izquierda{
+left:0;
+}
+
+.derecha{
+left:50%;
+}
+
+.derecha::after{
+left:-16px;
+}
+
+.contenido{
+padding:20px;
+background:white;
+border-radius:10px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.contenido img{
+width:100%;
+border-radius:10px;
+margin-top:10px;
+}
+
+/* FOOTER */
+
+footer{
+background:#001f3f;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width:768px){
+
+.timeline::after{
+left:31px;
+}
+
+.evento{
+width:100%;
+padding-left:70px;
+padding-right:25px;
+}
+
+.evento::after{
+left:15px;
+}
+
+.derecha{
+left:0%;
+}
+
+header h1{
+font-size:38px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>LA GUERRA FRÍA</h1>
+
+<p>
+Conflicto político, económico, militar e ideológico
+entre Estados Unidos y la Unión Soviética
+</p>
+
+</header>
+
+<!-- MENU -->
+
+<nav class="menu">
+
+<a class="menu-boton" href="#origen">Origen</a>
+<a class="menu-boton" href="#ideologias">Ideologías</a>
+<a class="menu-boton" href="#doctrinas">Doctrinas</a>
+<a class="menu-boton" href="#division">División</a>
+<a class="menu-boton" href="#conflictos">Conflictos</a>
+<a class="menu-boton" href="#carreras">Carreras</a>
+<a class="menu-boton" href="#etapas">Etapas</a>
+<a class="menu-boton" href="#timeline">Línea del Tiempo</a>
+<a class="menu-boton" href="#legado">Legado</a>
+<a class="menu-boton" href="#conclusion">Conclusión</a>
+
+</nav>
+
+<!-- ORIGEN -->
+
+<section id="origen">
+
+<h2>Origen y Definición</h2>
+
+<div class="contenedor">
+
+<div class="texto">
+
+<p>
+La Guerra Fría comenzó después de la Segunda Guerra Mundial en 1945.
+</p>
+
+<p>
+Estados Unidos y la Unión Soviética se convirtieron en las principales potencias mundiales.
+</p>
+
+<p>
+Estados Unidos defendía el capitalismo mientras que la Unión Soviética defendía el comunismo.
+</p>
+
+<p>
+Aunque nunca hubo una guerra directa,
+existieron amenazas nucleares, espionaje y conflictos indirectos.
+</p>
+
+</div>
+
+<div class="imagen">
+
+<img src="https://cdn.pixabay.com/photo/2017/08/06/00/21/people-2581913_1280.jpg">
+
+<img src="https://cdn.pixabay.com/photo/2016/11/29/03/53/army-1867285_1280.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- IDEOLOGÍAS -->
+
+<section id="ideologias">
+
+<h2>Choque de Ideologías</h2>
+
+<div class="contenedor">
+
+<div class="texto">
+
+<h3>Capitalismo</h3>
+
+<ul>
+<li>Libre mercado</li>
+<li>Propiedad privada</li>
+<li>Empresas privadas</li>
+<li>Democracia</li>
+</ul>
+
+<br>
+
+<h3>Comunismo</h3>
+
+<ul>
+<li>Economía controlada por el Estado</li>
+<li>Propiedad colectiva</li>
+<li>Partido único</li>
+<li>Igualdad social</li>
+</ul>
+
+</div>
+
+<div class="imagen">
+
+<img src="https://cdn.pixabay.com/photo/2015/01/08/18/26/manhattan-593333_1280.jpg">
+
+<img src="https://cdn.pixabay.com/photo/2016/11/22/19/15/red-square-1851048_1280.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DOCTRINAS -->
+
+<section id="doctrinas">
+
+<h2>Doctrinas de Contención</h2>
+
+<div class="contenedor">
+
+<div class="texto">
+
+<p>
+La Doctrina Truman buscaba detener el avance del comunismo.
+</p>
+
+<p>
+El Plan Marshall ayudó económicamente a Europa.
+</p>
+
+<p>
+La OTAN fue creada como alianza militar occidental.
+</p>
+
+</div>
+
+<div class="imagen">
+
+<img src="https://cdn.pixabay.com/photo/2017/01/20/00/30/military-1995980_1280.jpg">
+
+<img src="https://cdn.pixabay.com/photo/2016/11/18/17/20/army-1835698_1280.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DIVISIÓN -->
+
+<section id="division">
+
+<h2>División del Mundo</h2>
+
+<div class="contenedor">
+
+<div class="texto">
+
+<p>
+El mundo quedó dividido en dos bloques:
+capitalista y comunista.
+</p>
+
+<p>
+El Muro de Berlín simbolizó la separación mundial.
+</p>
+
+</div>
+
+<div class="imagen">
+
+<img src="https://cdn.pixabay.com/photo/2017/08/10/03/47/wall-2618464_1280.jpg">
+
+<img src="https://cdn.pixabay.com/photo/2017/06/13/22/42/checkpoint-2400883_1280.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONFLICTOS -->
+
+<section id="conflictos">
+
+<h2>Principales Conflictos</h2>
+
+<div class="contenedor">
+
+<div class="texto">
+
+<h3>Guerra de Corea</h3>
+
+<p>
+Corea del Norte fue apoyada por la URSS y China,
+mientras que Corea del Sur recibió apoyo de Estados Unidos.
+</p>
+
+<h3>Guerra de Vietnam</h3>
+
+<p>
+Estados Unidos intentó detener el avance del comunismo.
+</p>
+
+<h3>Crisis de los Misiles</h3>
+
+<p>
+La instalación de misiles soviéticos en Cuba
+provocó tensión nuclear mundial.
+</p>
+
+</div>
+
+<div class="imagen">
+
+<img src="https://cdn.pixabay.com/photo/2016/03/27/21/16/war-1283462_1280.jpg">
+
+<img src="https://cdn.pixabay.com/photo/2017/01/06/19/15/rocket-1958062_1280.jpg">
+
+<img src="https://cdn.pixabay.com/photo/2016/11/14/03/16/soldiers-1822450_1280.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CARRERAS -->
+
+<section id="carreras">
+
+<h2>Las Grandes Carreras</h2>
+
+<div class="contenedor">
+
+<div class="texto">
+
+<p>
+La carrera armamentista impulsó el desarrollo de armas nucleares.
+</p>
+
+<p>
+La carrera espacial llevó al hombre a la Luna en 1969.
+</p>
+
+<p>
+También existió espionaje entre la CIA y la KGB.
+</p>
+
+</div>
+
+<div class="imagen">
+
+<img src="https://cdn.pixabay.com/photo/2012/11/28/10/34/rocket-launch-67643_1280.jpg">
+
+<img src="https://cdn.pixabay.com/photo/2011/12/13/14/31/earth-11015_1280.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ETAPAS -->
+
+<section id="etapas">
+
+<h2>Etapas de la Guerra Fría</h2>
+
+<div class="contenedor">
+
+<div class="texto">
+
+<ol>
+<li>Inicio de tensión (1945-1953)</li>
+<li>Coexistencia pacífica (1953-1970)</li>
+<li>Recrudecimiento del conflicto (1970-1985)</li>
+<li>Final y caída de la URSS (1985-1991)</li>
+</ol>
+
+</div>
+
+<div class="imagen">
+
+<img src="https://cdn.pixabay.com/photo/2016/11/29/09/32/adult-1868750_1280.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- LÍNEA DEL TIEMPO -->
+
+<section id="timeline">
+
+<h2>Línea del Tiempo</h2>
+
+<div class="timeline">
+
+<div class="evento izquierda">
+<div class="contenido">
+<h3>1945</h3>
+<p>Fin de la Segunda Guerra Mundial.</p>
+<img src="https://cdn.pixabay.com/photo/2017/08/06/00/21/people-2581913_1280.jpg">
+</div>
+</div>
+
+<div class="evento derecha">
+<div class="contenido">
+<h3>1947</h3>
+<p>Inicio oficial de la Guerra Fría.</p>
+<img src="https://cdn.pixabay.com/photo/2017/01/20/00/30/military-1995980_1280.jpg">
+</div>
+</div>
+
+<div class="evento izquierda">
+<div class="contenido">
+<h3>1949</h3>
+<p>Creación de la OTAN.</p>
+<img src="https://cdn.pixabay.com/photo/2016/11/18/17/20/army-1835698_1280.jpg">
+</div>
+</div>
+
+<div class="evento derecha">
+<div class="contenido">
+<h3>1961</h3>
+<p>Construcción del Muro de Berlín.</p>
+<img src="https://cdn.pixabay.com/photo/2017/08/10/03/47/wall-2618464_1280.jpg">
+</div>
+</div>
+
+<div class="evento izquierda">
+<div class="contenido">
+<h3>1962</h3>
+<p>Crisis de los Misiles en Cuba.</p>
+<img src="https://cdn.pixabay.com/photo/2017/01/06/19/15/rocket-1958062_1280.jpg">
+</div>
+</div>
+
+<div class="evento derecha">
+<div class="contenido">
+<h3>1969</h3>
+<p>Llegada del hombre a la Luna.</p>
+<img src="https://cdn.pixabay.com/photo/2012/11/28/10/34/rocket-launch-67643_1280.jpg">
+</div>
+</div>
+
+<div class="evento izquierda">
+<div class="contenido">
+<h3>1989</h3>
+<p>Caída del Muro de Berlín.</p>
+<img src="https://cdn.pixabay.com/photo/2017/01/20/15/06/berlin-1994405_1280.jpg">
+</div>
+</div>
+
+<div class="evento derecha">
+<div class="contenido">
+<h3>1991</h3>
+<p>Fin de la Unión Soviética.</p>
+<img src="https://cdn.pixabay.com/photo/2016/11/29/09/32/adult-1868750_1280.jpg">
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- LEGADO -->
+
+<section id="legado">
+
+<h2>Legado</h2>
+
+<div class="contenedor">
+
+<div class="texto">
+
+<p>
+La Guerra Fría dejó avances tecnológicos,
+desarrollo espacial y cambios políticos mundiales.
+</p>
+
+</div>
+
+<div class="imagen">
+
+<img src="https://cdn.pixabay.com/photo/2017/01/20/15/06/berlin-1994405_1280.jpg">
+
+<img src="https://cdn.pixabay.com/photo/2016/11/29/05/45/audience-1866738_1280.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONCLUSIÓN -->
+
+<section id="conclusion">
+
+<h2>Conclusión</h2>
+
+<div class="contenedor">
+
+<div class="texto">
+
+<p>
+La Guerra Fría fue uno de los conflictos más importantes del siglo XX.
+</p>
+
+<p>
+Aunque nunca hubo una guerra directa,
+el miedo nuclear afectó al mundo entero.
+</p>
+
+<p>
+Este periodo transformó la política,
+la economía y la tecnología mundial.
+</p>
+
+</div>
+
+<div class="imagen">
+
+<img src="https://cdn.pixabay.com/photo/2016/11/19/14/00/map-1839157_1280.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>La Guerra Fría</h3>
+
+<p>
+Página informativa histórica
+</p>
+
+</footer>
+
+</body>
+</html>
